@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happiness Index Predictor</title>
+
+    <!-- CSS link -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Dark mode toggle -->
+    <div class="theme-toggle">
+        <label class="switch">
+            <input type="checkbox" id="themeSwitch">
+            <span class="slider round"></span>
+        </label>
+        <span class="toggle-text">Dark Mode</span>
+    </div>
+
+    <div class="container">
+        <h2>Happiness Index Predictor</h2>
+
+        <form id="predictForm" class="form-grid">
+
+            <div class="form-group">
+                <label>Age</label>
+                <div class="input-icon">
+                    <i class="fa fa-user"></i>
+                    <input type="number" id="age" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Gender</label>
+                <div class="input-icon">
+                    <i class="fa fa-venus-mars"></i>
+                    <select id="gender" required>
+                        <option value="">Select</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Daily Screen Time (hrs)</label>
+                <div class="input-icon">
+                    <i class="fa fa-mobile"></i>
+                    <input type="number" id="screen" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Sleep Quality (1–10)</label>
+                <div class="input-icon">
+                    <i class="fa fa-bed"></i>
+                    <input type="number" id="sleep" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Stress Level (1–10)</label>
+                <div class="input-icon">
+                    <i class="fa fa-bolt"></i>
+                    <input type="number" id="stress" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Days Without Social Media</label>
+                <div class="input-icon">
+                    <i class="fa fa-ban"></i>
+                    <input type="number" id="days" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Exercise Frequency (per week)</label>
+                <div class="input-icon">
+                    <i class="fa fa-dumbbell"></i>
+                    <input type="number" id="exercise" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Social Media Platform</label>
+                <div class="input-icon">
+                    <i class="fa fa-share-alt"></i>
+                    <select id="platform" required>
+                        <option value="">Select</option>
+                        <option>Instagram</option>
+                        <option>YouTube</option>
+                        <option>Facebook</option>
+                        <option>Twitter</option>
+                        <option>Snapchat</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit" class="btn">Predict</button>
+        </form>
+
+        <!-- LOADER -->
+        <div id="loader" class="loader hidden"></div>
+
+        <!-- RESULT CARD -->
+        <div id="result-card" class="result-card hidden">
+            <p>Your Happiness Score:</p>
+            <h1 id="score"></h1>
+        </div>
+    </div>
+
+    <!-- Script link -->
+    <script src="script.js"></script>
+</body>
+</html>
